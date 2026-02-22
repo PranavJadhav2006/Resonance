@@ -1,0 +1,226 @@
+/* GenomicAnalysis.css */
+
+/* --- ROOT & LAYOUT --- */
+.genomic-analysis-root {
+  background-color: #0B1221;
+  min-height: 100vh;
+  padding: 48px 24px;
+}
+
+@media (min-width: 960px) {
+  .genomic-analysis-root {
+    padding: 48px;
+  }
+}
+
+/* --- HEADER --- */
+.genomic-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.genomic-subtitle-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.genomic-page-title {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+  color: #fff;
+}
+
+.genomic-analyze-btn {
+  background-color: #8B5CF6 !important;
+  color: #fff !important;
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+  padding: 12px 32px !important;
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.4) !important;
+}
+
+.genomic-analyze-btn:hover {
+  background-color: #fff !important;
+  color: #8B5CF6 !important;
+}
+
+.genomic-analyze-btn:disabled {
+  background-color: rgba(139, 92, 246, 0.2) !important;
+  color: #8B5CF6 !important;
+  border: 1px solid rgba(139, 92, 246, 0.4) !important;
+  cursor: not-allowed;
+}
+
+/* --- BIOMARKER NODE (DNA RAIL) --- */
+.biomarker-node-card {
+  padding: 24px;
+  height: 100%;
+  background-color: rgba(22, 32, 50, 0.85);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.node-connection-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 10px;
+}
+
+.node-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.node-title {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+  color: #fff;
+}
+
+.node-sub {
+  font-family: 'Space Grotesk', sans-serif !important;
+  color: #64748B;
+  margin-bottom: 24px !important;
+  height: 40px;
+}
+
+.node-status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* --- VARIANT TABLE --- */
+.variant-panel {
+  background-color: rgba(22, 32, 50, 0.85);
+  border-radius: 8px;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  overflow: hidden;
+  width: 90vw;
+  margin: 0 auto;
+}
+
+.variant-panel-header {
+  padding: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.variant-table-th {
+  color: #64748B !important;
+  font-family: 'Space Grotesk', sans-serif !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.variant-table-cell {
+  color: #fff !important;
+  font-family: 'Space Grotesk', sans-serif !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.variant-gene-cell {
+  color: #8B5CF6 !important;
+  font-weight: 700 !important;
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+.table-row-hover:hover {
+  background-color: rgba(139, 92, 246, 0.05) !important;
+}
+
+/* --- SUMMARY PANEL --- */
+.summary-panel {
+  height: 100%;
+  background-color: rgba(239, 68, 68, 0.05);
+  border-radius: 8px;
+  border: 1px solid #EF4444;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-classification-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.summary-diagnosis-title {
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+  color: #fff;
+  margin-bottom: 8px !important;
+  line-height: 1.1 !important;
+}
+
+.summary-implication-box {
+  padding: 16px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+/* --- FOOTER --- */
+.genomic-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-nav-btn {
+  color: #64748B !important;
+  font-family: 'Space Grotesk', sans-serif !important;
+}
+
+.footer-nav-btn:hover {
+  color: #fff !important;
+}
+
+.footer-action-btn {
+  background-color: #8B5CF6 !important;
+  color: #fff !important;
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+  padding: 8px 32px !important;
+}
+
+.footer-action-btn:hover {
+  background-color: #fff !important;
+  color: #8B5CF6 !important;
+}
+
+.footer-secondary-btn {
+  color: #8B5CF6 !important;
+  border-color: #8B5CF6 !important;
+  font-family: 'Rajdhani', sans-serif !important;
+  font-weight: 700 !important;
+}
+
+/* --- SPINNER ANIMATION --- */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.spinner-icon {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #000;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}

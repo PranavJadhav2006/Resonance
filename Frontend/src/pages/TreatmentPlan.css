@@ -1,0 +1,336 @@
+/* --- PROFESSIONAL TREATMENT PLAN THEME --- */
+
+.treatment-plan-root {
+    background: #070B14; /* Deeper clinical background */
+    min-height: 100vh;
+    color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+}
+
+.fluid-container {
+    padding: 3rem 6rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* Intelligence Panel - High Visibility */
+.intelligence-panel {
+    background: linear-gradient(135deg, rgba(91, 111, 246, 0.15) 0%, rgba(124, 92, 255, 0.05) 100%);
+    border: 1px solid rgba(91, 111, 246, 0.4);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(91, 111, 246, 0.1);
+}
+
+.intelligence-panel::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #5B6FF6;
+}
+
+.intelligence-icon-box {
+    background: rgba(91, 111, 246, 0.2);
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(91, 111, 246, 0.3);
+}
+
+/* Protocol Card - Primary Focus */
+.recommendation-card {
+    background: #0F172A;
+    border: 1px solid rgba(33, 212, 189, 0.3);
+    border-radius: 18px;
+    padding: 3rem;
+    margin-bottom: 3rem;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.protocol-badge {
+    background: rgba(33, 212, 189, 0.15);
+    color: #21D4BD;
+    padding: 6px 16px;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 1px solid rgba(33, 212, 189, 0.3);
+}
+
+.protocol-name {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: 2.75rem;
+    color: #fff;
+    margin: 1.5rem 0;
+    letter-spacing: -1px;
+}
+
+/* Differential Logic Grid */
+.logic-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1.5rem !important;
+    margin-top: 2rem;
+}
+
+.logic-card {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.logic-card:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-4px);
+}
+
+.logic-card.highlight-cyan { border-top: 3px solid #00F0FF; }
+.logic-card.highlight-purple { border-top: 3px solid #7C5CFF; }
+.logic-card.highlight-amber { border-top: 3px solid #F59E0B; }
+
+.logic-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.logic-title {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.logic-desc {
+    font-size: 0.875rem;
+    color: #94A3B8;
+    line-height: 1.6;
+    font-family: "Inter", sans-serif;
+}
+
+/* Confidence Meter */
+.confidence-bar-container {
+    margin-top: 3rem;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 99px;
+    position: relative;
+    overflow: visible;
+}
+
+.confidence-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #5B6FF6, #21D4BD);
+    border-radius: 99px;
+    position: relative;
+    transition: width 1.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.confidence-label {
+    position: absolute;
+    right: 0;
+    top: -30px;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    color: #21D4BD;
+    font-size: 1.1rem;
+}
+
+/* General Layout Items */
+.card-glass {
+    background: rgba(15, 23, 42, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-family: "Rajdhani", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-title::before {
+    content: '';
+    width: 4px;
+    height: 24px;
+    background: #5B6FF6;
+    border-radius: 2px;
+}
+
+.params-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.param-display {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 1.25rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.param-label {
+    font-size: 0.65rem;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.param-value {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+.param-value.highlight { color: #21D4BD; }
+
+/* Protocol Comparison Grid */
+.protocol-comparison-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1.5rem !important;
+    margin-bottom: 3rem;
+    width: 100%;
+}
+
+@media (max-width: 1200px) {
+    .protocol-comparison-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .protocol-comparison-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Timeline bar styles */
+.timeline-item {
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-tech {
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+}
+
+.btn-primary-gradient {
+    background: linear-gradient(135deg, #5B6FF6 0%, #7C5CFF 100%);
+    color: #fff;
+    border: none;
+    box-shadow: 0 10px 30px rgba(91, 111, 246, 0.3);
+}
+
+.btn-primary-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 40px rgba(91, 111, 246, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #94A3B8;
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+/* Institutional Experience Match Styles */
+.experience-match-panel {
+    background: linear-gradient(135deg, rgba(33, 212, 189, 0.15) 0%, rgba(11, 18, 33, 0.05) 100%) !important;
+    border: 1px solid rgba(33, 212, 189, 0.4) !important;
+    box-shadow: 0 0 30px rgba(33, 212, 189, 0.1) !important;
+}
+
+.experience-match-panel::before {
+    background: #21D4BD !important;
+}
+
+.experience-case-card {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(33, 212, 189, 0.2);
+    border-radius: 10px;
+    padding: 1.25rem;
+    min-width: 300px;
+    flex: 1;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.experience-case-card:hover {
+    border-color: rgba(33, 212, 189, 0.5);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.case-id {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 0.65rem;
+    color: #64748B;
+    letter-spacing: 1px;
+}
+
+.similarity-tag {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: #21D4BD;
+}
+
+.correction-badge {
+    display: inline-flex;
+    align-items: center;
+    background: rgba(91, 111, 246, 0.2);
+    color: #5B6FF6;
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    border: 1px solid rgba(91, 111, 246, 0.3);
+}

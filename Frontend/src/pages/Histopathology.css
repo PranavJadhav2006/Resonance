@@ -1,0 +1,173 @@
+.report-viewer {
+    background: var(--bg-secondary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-xl);
+    margin: 2rem;
+}
+
+.report-content {
+    background: #162032; /* Glass Navy */
+    color: #F8FAFC; /* Starlight */
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-lg);
+    font-family: 'Times New Roman', serif;
+    line-height: 1.8;
+    border: 1px solid rgba(0, 240, 255, 0.1); /* Subtle Cyan border */
+    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+.highlight {
+    background: rgba(0, 240, 255, 0.15); /* Cyan highlight instead of yellow */
+    color: #00F0FF;
+    padding: 0 0.25rem;
+    border-radius: 2px;
+}
+
+.extracted-data {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.data-card {
+    background: var(--bg-elevated);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-blue);
+}
+
+.card-glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    box-shadow: var(--glass-shadow);
+}
+
+/* Custom Additions */
+.histo-container {
+    background-color: #0B1221;
+    min-height: 100vh;
+}
+
+.histo-header-content {
+    padding-left: 2rem;
+}
+
+.histo-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.processing-card {
+    text-align: center;
+    padding: 60px;
+    margin: 2rem;
+    border: 1px solid rgba(5, 151, 137, 0.3);
+}
+
+.processing-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.processing-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1rem;
+    color: #94A3B8;
+}
+
+.upload-card {
+    margin: 2rem;
+}
+
+.results-card {
+    margin: 2rem;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+.results-header {
+    padding: 16px;
+    background-color: rgba(0, 240, 255, 0.05);
+    border-bottom: 1px solid rgba(0, 240, 255, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results-title {
+    font-family: 'Rajdhani', sans-serif !important;
+    font-weight: 700 !important;
+    color: #fff;
+    letter-spacing: 1px !important;
+    font-size: 1.2rem !important;
+}
+
+.plan-card {
+    margin: 2rem;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+.evidence-card {
+    margin: 2rem;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+.report-viewer-card {
+    margin: 2rem;
+}
+
+.action-buttons {
+    margin-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.btn-back {
+    background: transparent;
+    border: 1px solid #64748B;
+    color: #94A3B8;
+    font-family: 'Space Grotesk', sans-serif;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-view-plan {
+    background: linear-gradient(45deg, #EC4899, #8B5CF6);
+    border: none;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    padding: 12px 32px;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+    cursor: pointer;
+}
+
+.btn-view-plan:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.spinner-icon {
+    margin: 0 auto 20px;
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(0, 240, 255, 0.2);
+    border-top-color: #00F0FF;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
